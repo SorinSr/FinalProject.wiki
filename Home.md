@@ -1,1 +1,2 @@
 Aceasta este aplicația finală pentru cursul de Android Fundamentals organizat de Google - Atelierul Digital pentru programatori. În această aplicație am folosit diverse elemente de interfata grafică, fragmente, constrained layout si recycler view. Aplicația este structurată într-un navigation drawer. Comunicarea intre activitati se realizeaza prin intermediul intent-urilor si bundle-urilor. Datele sunt stocate in Firebase, în Cloud Firestore.
+*
